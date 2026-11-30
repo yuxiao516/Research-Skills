@@ -1,28 +1,34 @@
 # Research-Skills
 
-科研通用技能库 V1.1（2026-11-30，RS-S02）。面向工程科学与学术写作。
+科研通用技能库 V1.2（2026-11-30，RS-S03）。面向工程科学研究和学术写作。保留十项技能，科学真实性优先，按任务规模减负。
 
 ## 技能目录
 | ID | SKILL | 功能 |
 |---|---|---|
-| RS-01 | [literature-review](skills/literature-review/SKILL.md) | 文献综述 |
-| RS-02 | [citation-verification](skills/citation-verification/SKILL.md) | 引证核验与证据锁定 |
-| RS-03 | [manuscript-review](skills/manuscript-review/SKILL.md) | 模拟审稿 |
-| RS-04 | [redundancy-check](skills/redundancy-check/SKILL.md) | 去冗余 |
-| RS-05 | [academic-writing](skills/academic-writing/SKILL.md) | 学术写作 |
-| RS-06 | [research-handover](skills/research-handover/SKILL.md) | 科研交接 |
-| RS-07 | [scientific-figure-review](skills/scientific-figure-review/SKILL.md) | 科研图件审查 |
-| RS-08 | [journal-selection](skills/journal-selection/SKILL.md) | 期刊筛选 |
-| RS-09 | [mathematical-verification](skills/mathematical-verification/SKILL.md) | 数学及动力学核查 |
+| RS-01 | [literature-review](skills/literature-review/SKILL.md) | 文献综述与证据综合 |
+| RS-02 | [citation-verification](skills/citation-verification/SKILL.md) | 引证核验与科学证据保护 |
+| RS-03 | [manuscript-review](skills/manuscript-review/SKILL.md) | 模拟审稿与贡献判断 |
+| RS-04 | [redundancy-check](skills/redundancy-check/SKILL.md) | 去冗余与内容价值判断 |
+| RS-05 | [academic-writing](skills/academic-writing/SKILL.md) | 学术写作及新综合 |
+| RS-06 | [research-handover](skills/research-handover/SKILL.md) | 分级科研记录及交接 |
+| RS-07 | [scientific-figure-review](skills/scientific-figure-review/SKILL.md) | 科研图件与版面信息密度 |
+| RS-08 | [journal-selection](skills/journal-selection/SKILL.md) | 期刊筛选及投稿适配 |
+| RS-09 | [mathematical-verification](skills/mathematical-verification/SKILL.md) | 分级数学与动力学核查 |
 | RS-10 | [manuscript-consistency](skills/manuscript-consistency/SKILL.md) | 全文一致性与回归 |
 
-## 使用方式
-先读取[共用工作流与权限契约](docs/workflow-v1.1.md)、[记录模板](templates/records.md)，再按任务加载指定 SKILL.md；默认只读审查，修改需授权并使用副本。不需要原生安装、API 密钥或第三方脚本。GitHub 文件是操作规程，不自动运行。
+## 调用
+先读取[共用契约与分级工作流](docs/workflow-v1.2.md)，按任务加载相关 SKILL，按需使用[记录模板](templates/records.md)。
+- L1 快速：局部文本、单一问题，直接给结果及必要依据。
+- L2 标准：章节或专项研究，记录主要发现、重要变更及证据缺口。
+- L3 深度：全文、核心模型、投稿终审或正式交接，完成必要的证据基线及回归验收。
+深度由任务范围和风险决定；与 REVIEW/VERIFY/EDIT/RELEASE 权限独立。只读审查不改原稿；批量授权内可修改副本并集中报告；实质科学变更另行标记确认。
 
-综述主线：G0 固定版本/RS-03 初审 → G1 RS-02 证据锁定 → G2 RS-04 去冗余台账 → G3 RS-05 授权重构 → G4 RS-02/10 回归 → G5 RS-03 复审、RS-06 归档。RS-01 补检、RS-07 图件、RS-09 数学按需介入；RS-08 选刊可前置。没有修改授权时止于建议。
+## 科研质量
+MUST 保护真实性、科学逻辑、必要证据限定、授权和保密；SHOULD/MAY 按范围与风险使用。锁定已核证据而不是原稿观点。允许删除独有但低价值的内容，也鼓励有证据的新综合。不要把台账完整度等同科研质量。
+L3 综述：G0 固定版本 → G1 核心证据 → G2 内容价值及冗余 → G3 授权重构 → G4 回归核验 → G5 复审归档。L1/L2 只做必要子步骤。RS-02 主责实质核证，RS-10 主责一致性，复用记录，不重复造表。
 
-## 质量与版本
-[来源审查 V1.0](docs/source-audit.md) · [变更日志](docs/changelog.md) · [验收样例](tests/acceptance-cases.md)。规则走查不等于真实论文验证；实际执行必须报告覆盖范围和 PASS/FAIL/BLOCKED/NOT_RUN/NA。旧版本由 Git 历史保留。V1.1 是通用规程的独立重构，不代表上游项目背书。
+## 版本与验证
+[变更日志](docs/changelog.md) · [来源审查](docs/source-audit.md) · [合成验收用例](tests/acceptance-cases.md)。V1.1 的[历史工作流](docs/workflow-v1.1.md)仅用于历史参考；配套旧版文件可在 Git 历史恢复。V1.2 规则自检和文件检查不等于真实任务验证，不自动安装为 ChatGPT 原生技能。
 
 ## 保密
-公开仓库仅存通用方法、模板、合成样例，不上传未发表研究资料、稿件、专利、私有文献、凭证。使用者负责科研复核与最终提交。
+公开仓库仅存通用规程、模板、公开来源、合成用例。不上传未发表的论文、专利、数据、私有文献及凭证。科研作者负责复核并批准提交。
