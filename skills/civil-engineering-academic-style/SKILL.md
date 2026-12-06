@@ -2,13 +2,13 @@
 name: civil-engineering-academic-style
 description: 校核建筑结构、结构动力学、结构振动控制的物理对象、术语和学科表达。
 metadata:
-  version: '1.3'
+  version: "1.5"
   id: RS-14
 ---
 # RS-14 土木工程与结构动力学术语及文风
 按共用流程 docs/academic-expression-workflow-v1.3.md 及 V1.2 契约。使用 docs/civil-style-reference.md 的有限校准样本及术语卡，非完整标准词库。
 
-## V1.5 RC1 增量
+## V1.5 增量
 通过 [V1.5流程](../../docs/manuscript-benchmark-workflow-v1.5.md) B0动态补充适用学科、文种及章节的RS-20参考集；旧校准卡仍为有限候选样本，不能替代物理定义、原研究及适用规范。RS-11–14共享样本，不分别检索。
 
 ## 术语裁定
