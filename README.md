@@ -1,6 +1,6 @@
 # Research-Skills
 
-科研通用技能库 V1.4（2026-12-01，DR-SK01R）。面向原创工程科学研究和学术写作。继承 V1.3 十四项技能，新增五项原创科研技能，共十九项；科学真实性优先，按任务规模减负。
+科研通用技能库 V1.5 RC1（2026-12-06，RS-S20候选版）。继承V1.4十九项技能，新增RS-20，共二十项；科学真实性优先，按任务规模减负。
 
 ## 技能目录
 | ID | SKILL | 功能 |
@@ -24,6 +24,7 @@
 | RS-17 | [causal-computational-experiments](skills/causal-computational-experiments/SKILL.md) | 机制辨识与计算实验 |
 | RS-18 | [constrained-engineering-optimization](skills/constrained-engineering-optimization/SKILL.md) | 工程约束优化 |
 | RS-19 | [experimental-design-and-identification](skills/experimental-design-and-identification/SKILL.md) | 实体试验与系统辨识 |
+| RS-20 | [high-quality-paper-benchmarking](skills/high-quality-paper-benchmarking/SKILL.md) | 高质量同类论文前置对标与标准校准 |
 
 ## 调用
 先读取[共用契约与分级工作流](docs/workflow-v1.2.md)，按任务加载相关 SKILL，按需使用[记录模板](templates/records.md)。
@@ -31,6 +32,8 @@
 - L2 标准：章节或专项研究，记录主要发现、重要变更及证据缺口。
 - L3 深度：全文、核心模型、投稿终审或正式交接，完成必要的证据基线及回归验收。
 深度由任务范围和风险决定；与 REVIEW/VERIFY/EDIT/RELEASE 权限独立。只读审查不改原稿；批量授权内可修改副本并集中报告；实质科学变更另行标记确认。
+
+论文任务默认前置：[V1.5论文对标及质量控制流程](docs/manuscript-benchmark-workflow-v1.5.md)，先RS-20选取或复用高质量同类论文，实际查阅相关内容，提取适用规则，再写作、修订、精简或审稿。纯机械修复、局部回归、非论文原创探索不强制新检索；缺访问如实披露。参照样文不替代原始证据和官方要求。参见[候选版用例](tests/manuscript-benchmark-cases.md)。
 
 学术表达专项：再读取 [V1.3 学术表达共用流程](docs/academic-expression-workflow-v1.3.md)，按问题选择 RS-11–14；RS-04 主责跨段冗余，RS-05 负责授权重构，RS-02/10 负责证据及一致性回归。一次综合修订，不作四遍全文重写。防御性写作、去模板化、内部语言和专业术语均优先使用此入口。冻结内容及作者授权范围不得自动扩大。
 
