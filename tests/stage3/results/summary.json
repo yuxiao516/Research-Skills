@@ -1,0 +1,66 @@
+{
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "rows": 70,
+  "checks": {
+    "N01": {
+      "pass": true,
+      "min_mass_eigenvalue": 74.07779534505191,
+      "coordinate_error": 3.777149006217576e-15
+    },
+    "N02": {
+      "pass": true,
+      "linear_exact_error": 6.298778986767193e-13
+    },
+    "N03": {
+      "pass": true,
+      "energy_residual": 3.907737108192885e-12,
+      "free_energy_max_increase_J": -1.5924979810851308e-08
+    },
+    "N04": {
+      "pass": true,
+      "rk4_coarse": 2.437568244898783e-07,
+      "rk4_fine": 1.1587742451243274e-07,
+      "rms_sampling": 5.888928375366121e-07
+    },
+    "N05": {
+      "pass": true,
+      "interaction_rms_m": {
+        "8.5": 4.32797831941994e-05,
+        "10.0": -0.0004477068553913298,
+        "11.5": -7.748398466962247e-06
+      }
+    },
+    "N06": {
+      "pass": true,
+      "winners": {
+        "0.0": {
+          "eta": 1.05,
+          "zeta": 0.07,
+          "feasible_designs": 7,
+          "train_worst_rms": 0.006382169822151043,
+          "holdout_worst_rms": 0.010798931752088212,
+          "holdout_feasible": true
+        },
+        "2000000.0": {
+          "eta": 0.95,
+          "zeta": 0.07,
+          "feasible_designs": 8,
+          "train_worst_rms": 0.007776477017321329,
+          "holdout_worst_rms": 0.010527771726794276,
+          "holdout_feasible": true
+        }
+      }
+    },
+    "N07": {
+      "pass": true,
+      "rejected": [
+        "missing",
+        "duplicate",
+        "nonfinite",
+        "false_feasible"
+      ]
+    }
+  }
+}

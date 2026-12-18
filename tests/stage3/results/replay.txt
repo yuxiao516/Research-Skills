@@ -1,0 +1,4 @@
+2026-12-18, same machine, fresh temporary directory. Copied run_benchmark.py only; generated new runs.csv and summary.json from parameters in code, not from prior results. Actual comparison: cmp both files, no differences. SHA256 same both copies:
+runs.csv 0714f1539d92589890e59f3c117725f430ed5d508d2291349c887ce40b4a157c
+summary.json acc9128b7a768dd61d2ea64fe4de152c1aeb0d6cd817ad55893f29cff2df083f
+PASS same-runtime replay; not independent machine or independent human.

@@ -1,0 +1,3 @@
+PASS beta=0: 7/9 feasible training designs; independently reconstructed best and holdout
+PASS beta=2e+06: 8/9 feasible training designs; independently reconstructed best and holdout
+PASS 70 unique cases, constraints, winners, all three interactions
