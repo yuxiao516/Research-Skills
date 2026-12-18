@@ -1,0 +1,4 @@
+/dist/
+/.agents/skills/
+__pycache__/
+*.pyc

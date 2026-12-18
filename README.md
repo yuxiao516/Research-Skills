@@ -1,6 +1,6 @@
 # Research-Skills
 
-科研通用技能库 V1.6-RC1 第一阶段候选（2026-12-18）。继承V1.5正式基线，保留20项技能名称、编号和科学内容版本，仅统一治理、路由、授权和验收。尚未正式发布；独立打包/原生安装及行为验证留待后续阶段。各技能 metadata.version 保留原模块科学内容版本；suite_version 表示本次治理适配版本。
+科研通用技能库 V1.6-RC1 第二阶段候选（2026-12-18）。继承V1.5正式基线，保留20项技能名称、编号和科学内容版本，仅统一治理、路由、授权和验收。尚未正式发布；第二阶段已实现独立打包与部署，实际原生模型调用尚未完成验收。各技能 metadata.version 保留原模块科学内容版本；suite_version 表示本次治理适配版本。
 
 ## 技能目录
 | ID | SKILL | 功能 |
@@ -31,6 +31,9 @@
 2. 读取所需 SKILL，按实际需要调用协同技能及[记录模板](templates/records.md)，不得为简单任务加载全库或重复审查。
 3. 专项流程按任务加载：[论文对标及质量控制](docs/manuscript-workflow-v1.6.md) · [学术表达](docs/academic-expression-workflow-v1.6.md) · [原创研究](docs/original-research-workflow-v1.6.md)。沿U0–U5按需执行；既有G/B编号仅用于追溯。
 4. 科学真实性、必要证据边界、授权与保密优先。实际计算与对外操作权限分开；单项验收用PASS/FAIL/BLOCKED/NOT_RUN/NA，PARTIAL仅汇总。无资源时明确范围限制；不假称自动安装或完整调用。
+
+## 独立部署与跨平台调用
+[第二阶段部署指南](docs/compatibility-v1.6-stage2.md) · [实际兼容性验证](docs/validation-v1.6-rc1-stage2.md)。
 
 ## 版本与验证
 [第一阶段候选验收](docs/validation-v1.6-rc1.md) · [新增规则验收情境](tests/governance-v1.6-cases.md)。V1.1–V1.5流程和旧验收记录仅作历史证据，不作为当前治理入口。
